@@ -1,5 +1,5 @@
 // ===== CONFIG =====
-const WS_URL = "anon-chat-production-ea76.up.railway.app"; // GANTI INI
+const WS_URL = "wss://anon-chatv11-production.up.railway.app"; // GANTI INI
 // ==================
 
 const room = prompt("Room:");
