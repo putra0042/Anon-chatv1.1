@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  margin: 0;
+  background: #0e0e0e;
+  color: #e5e5e5;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  height: 48px;
+  background: #121212;
+  border-bottom: 1px solid #1f1f1f;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #2ecc71;
+  border-radius: 50%;
+}
+
+.room {
+  font-weight: bold;
+}
+
+.exit {
+  background: none;
+  border: 1px solid #333;
+  color: #ccc;
+  padding: 4px 10px;
+}
+
+.wrap {
+  flex: 1;
+  display: flex;
+}
+
+aside {
+  width: 160px;
+  border-right: 1px solid #1f1f1f;
+  padding: 10px;
+  background: #101010;
+}
+
+aside .title {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+aside li {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #aaa;
+  animation: userIn 0.3s ease;
+}
+
+@keyframes userIn {
+  from { opacity: 0; transform: translateX(-6px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.msg {
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.msg span {
+  color: #4aa3ff;
+}
+
+.system {
+  font-size: 12px;
+  color: #777;
+  text-align: center;
+  margin: 8px 0;
+  opacity: 0;
+  animation: joinFade 0.6s ease forwards;
+}
+
+@keyframes joinFade {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+input {
+  border: none;
+  border-top: 1px solid #1f1f1f;
+  padding: 10px;
+  background: #121212;
+  color: #fff;
+}
